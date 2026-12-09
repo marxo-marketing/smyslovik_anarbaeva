@@ -83,14 +83,27 @@
 @media(max-width:1000px){#nata-smyslovik .sn-band-grid{gap:40px}#nata-smyslovik .sn-start-grid{gap:36px}#nata-smyslovik .sn-intro{gap:36px}#nata-smyslovik .sn-feature{padding:24px}}
 @media(max-width:760px){#nata-smyslovik .sn-wrap{padding:0 24px}#nata-smyslovik .sn-hero{padding:44px 0 48px}#nata-smyslovik h1{font-size:clamp(42px,9.7vw,64px)}#nata-smyslovik h1 .sn-name{font-size:.53em;line-height:1.25;margin-top:16px}#nata-smyslovik .sn-intro,#nata-smyslovik .sn-band-grid,#nata-smyslovik .sn-start-grid{grid-template-columns:minmax(0,1fr);gap:28px}#nata-smyslovik .sn-hero-actions{justify-self:start;max-width:390px}#nata-smyslovik .sn-band{padding:42px 0}#nata-smyslovik .sn-band h2{max-width:none}#nata-smyslovik .sn-band h2 br{display:none}#nata-smyslovik .sn-section{padding:52px 0}#nata-smyslovik .sn-features{grid-template-columns:minmax(0,1fr)}#nata-smyslovik .sn-demo{grid-template-columns:minmax(0,1fr)}#nata-smyslovik .sn-feature{padding:24px}#nata-smyslovik .sn-lead{font-size:17px}#nata-smyslovik .sn-footer-row{align-items:start;flex-direction:column}}
 @media(max-width:440px){#nata-smyslovik .sn-wrap{padding:0 20px}#nata-smyslovik .sn-top{gap:20px;padding:20px 0;align-items:start}#nata-smyslovik .sn-brand{font-size:11px;max-width:210px}#nata-smyslovik .sn-top a{font-size:11px;white-space:nowrap}#nata-smyslovik .sn-hero .sn-kicker{font-size:10px;letter-spacing:.035em;padding:7px 10px}#nata-smyslovik h1{font-size:clamp(36px,10.2vw,45px)}#nata-smyslovik h2{font-size:32px}#nata-smyslovik .sn-steps>li{padding-left:48px}#nata-smyslovik .sn-steps>li:before{width:32px;height:32px;font-size:14px;border-radius:10px}#nata-smyslovik .sn-steps>li:not(:last-child):after{left:15px;top:40px}#nata-smyslovik .sn-copybox{padding:18px}#nata-smyslovik .sn-demo>div{padding:24px}#nata-smyslovik .sn-btn{width:100%;padding:14px 19px}#nata-smyslovik .sn-switch{width:100%}#nata-smyslovik .sn-switch a{flex:1;text-align:center;padding:11px 18px}#nata-smyslovik .sn-footer-row{align-items:stretch}}
+
+#nata-smyslovik .sn-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:40px;padding:58px 0 64px}
+#nata-smyslovik .sn-hero h1{font-size:clamp(48px,5.2vw,70px)}
+#nata-smyslovik .sn-hero h1 .sn-name{font-size:.51em}
+#nata-smyslovik .sn-hero .sn-kicker{font-size:10px;letter-spacing:.045em}
+#nata-smyslovik .sn-hero .sn-lead{font-size:17px;max-width:560px}
+#nata-smyslovik .sn-hero-visual{position:relative;margin:0;align-self:stretch;min-height:520px;border-radius:160px 160px 24px 24px;overflow:hidden;background:#E9EDE3;border:1px solid #E0E5D8}
+#nata-smyslovik .sn-hero-visual img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
+#nata-smyslovik .sn-hero-visual figcaption{position:absolute;bottom:26px;left:24px;right:24px;background:#FFFFFFE8;backdrop-filter:blur(12px);border:1px solid #fff;border-radius:14px;padding:16px 20px;display:flex;flex-direction:column;font-size:14px;line-height:1.5;color:#3D4636}
+#nata-smyslovik .sn-hero-visual strong{font-size:24px;font-weight:800;letter-spacing:-.04em;color:#171917}
+@media(max-width:1000px){#nata-smyslovik .sn-hero{grid-template-columns:minmax(0,1fr);gap:32px}#nata-smyslovik .sn-hero h1{font-size:clamp(48px,8vw,70px)}#nata-smyslovik .sn-hero-visual{min-height:0;aspect-ratio:1.5;border-radius:24px}#nata-smyslovik .sn-hero-visual img{object-position:center 46%}#nata-smyslovik .sn-hero-visual figcaption{max-width:260px}}
+@media(max-width:440px){#nata-smyslovik .sn-hero{padding:38px 0 42px;gap:28px}#nata-smyslovik .sn-hero h1{font-size:clamp(36px,10.2vw,45px)}#nata-smyslovik .sn-hero .sn-kicker{font-size:9px}#nata-smyslovik .sn-hero-visual{aspect-ratio:1.05}#nata-smyslovik .sn-hero-visual figcaption{left:16px;right:16px;bottom:16px;padding:12px 16px;font-size:12px;max-width:220px}#nata-smyslovik .sn-hero-visual strong{font-size:21px}}
 </style>
 <div id="nata-smyslovik" lang="ru">
  <div class="sn-wrap">
   <header class="sn-top"><div class="sn-brand">Студия системного маркетинга<br>Наты Анарбаевой</div><a href="#sn-install">Как установить</a></header>
-  <section class="sn-hero" aria-labelledby="sn-title">
+  <section class="sn-hero" aria-labelledby="sn-title"><div class="sn-hero-copy">
    <p class="sn-kicker">Ваш помощник по смыслам · Claude и Codex</p>
    <h1 id="sn-title">Забирайте<br><span class="sn-accent">Смысловика</span><span class="sn-name">от Наты Анарбаевой</span></h1>
    <div class="sn-intro"><p class="sn-lead">Чтобы за словами «качественно» и «индивидуальный подход» наконец появился ответ: <b>почему клиенту стоит выбрать вас?</b></p><div class="sn-hero-actions"><a class="sn-btn sn-lime" href="#sn-install">Установить Смысловика</a><p class="sn-small">Покажем каждый шаг. Даже если слово «скилл» вы сегодня услышали впервые.</p></div></div>
+   </div><figure class="sn-hero-visual"><img src="https://raw.githubusercontent.com/marxo-marketing/smyslovik_anarbaeva/main/tilda/assets/smyslovik-hero.jpg" alt="Хромированный речевой пузырь и карточки — образ работы со смыслами" width="800" height="1000" fetchpriority="high"><figcaption><span>Слова есть.</span><strong>Найдём смысл.</strong></figcaption></figure>
   </section>
  </div>
  <section class="sn-band"><div class="sn-wrap sn-band-grid"><div><p class="sn-kicker">Что вы получаете</p><h2>Маркетолог <br>с характером.</h2></div><p>Смысловик разбирает оффер, замечает слабую логику и помогает найти ценность, которую поймёт ваша аудитория. Говорит прямо, с иронией, без воды. Если смысл не работает — объяснит почему и предложит, как усилить.</p></div></section>
